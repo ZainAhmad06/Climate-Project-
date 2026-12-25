@@ -1,0 +1,8 @@
+# Tested with Python 3.13 on Linux (December 2026)
+pyomo==6.11.0
+highspy==1.16.1
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+pvlib==0.16.1
+openpyxl==3.1.5
